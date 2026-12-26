@@ -1,0 +1,115 @@
+regime,section_or_id,field,data_object
+CBAM,1.1,Reporting period – Start,D5
+CBAM,1.2,Reporting period – End,D5
+CBAM,1.3,Name of the installation (English name),D2
+CBAM,1.4,"Street, Number",D2
+CBAM,1.5,Post code,D2
+CBAM,1.6,City,D2
+CBAM,1.7,Country,D2
+CBAM,1.8,UNLOCODE,D2
+CBAM,1.9,Coordinates of the main emission source (latitude),D2
+CBAM,1.10,Coordinates of the main emission source (longitude),D2
+CBAM,1.11,Name of authorized representative,D1
+CBAM,1.12,Email,D1
+CBAM,1.13,Telephone,D1
+CBAM,1.14,Economic activity,D1
+CBAM,2.1,Company Name (verifier),D8
+CBAM,2.2,Accreditation Member State,D8
+CBAM,2.3,Name of the national accreditation body,D8
+CBAM,2.4,Registration number issued by the Accreditation body,D8
+CBAM,2.5,Authorised representative of the verifier – Name / Email,D8
+CBAM,2.6,"Verification opinion: positive / negative (platform field, not in the template)",D8
+CBAM,2.7,"Verification report file, PDF upload (platform field)",D8
+CBAM,2.8,Registered in the CBAM Registry (O3CI)? (platform field),D8
+CBAM,3.1,Aggregated goods category,D3
+CBAM,3.2,CN code (selected by CN in template sheet E_PurchPrec),D3
+CBAM,3.3,Route 1 … Route 6,D7
+CBAM,3.4,Only direct production (generated automatically by the template),D7
+CBAM,4.1,Specific embedded direct emissions (SEE (direct)),D7
+CBAM,4.2,Specific electricity consumption (for SEE (indirect)),D7
+CBAM,4.3,Electricity emission factor (for SEE (indirect)),D7
+CBAM,4.4,Specific embedded indirect emissions (SEE (indirect)),D7
+CBAM,4.5,Source (template column name),D7
+CBAM,4.6,Justification for use of default values (if relevant),D7
+CBAM,4.7,Did the upstream precursors of this precursor use default values? (platform field),D6
+CBAM,5.1,Total quantity supplied to us this year (tonnes),D4
+CBAM,5.2,Shipping installation (if the supplier has several plants),D6
+CBAM,5.3,Evidence of the year of production,D5
+CBAM,5.4,Evidence of carbon price paid (if any),D7
+EUDR,A,operator_role,D9
+EUDR,A,legal_name,D1
+EUDR,A,size_class,D9
+EUDR,A,established_on,D9
+EUDR,A,establishment_country,D1
+EUDR,A,eori,D1
+EUDR,A,other_identifiers[],D1
+EUDR,A,address.street,D1
+EUDR,A,address.postal_code,D1
+EUDR,A,address.city,D1
+EUDR,A,address.country,D1
+EUDR,A,email,D1
+EUDR,A,phone,D1
+EUDR,A,web_address,D1
+EUDR,A,is_registered_in_is,D8
+EUDR,A,ws_operator_access_identifier,D8
+EUDR,A,represented_operator,D9
+EUDR,A,mandate_document,D9
+EUDR,A,compliance_officer,D9
+EUDR,A,independent_audit_function,D9
+EUDR,A,simplified_dd_banned,D8
+EUDR,B,internal_reference,D9
+EUDR,B,activity_type,D9
+EUDR,B,country_of_activity,D9
+EUDR,B,border_cross_country,D9
+EUDR,B,geolocation_confidential,D2
+EUDR,B,comment_to_ca,D9
+EUDR,B,grouped_declarations[],D8
+EUDR,B,declaration_text_ack,D9
+EUDR,B,signatory,D9
+EUDR,C,commodity_category,D3
+EUDR,C,hs_code,D3
+EUDR,C,in_scope_exemption,D3
+EUDR,C,description,D3
+EUDR,C,trade_name,D3
+EUDR,C,contained_commodities[],D3
+EUDR,C,species[],D3
+EUDR,C,net_mass_kg,D4
+EUDR,C,supplementary_unit_value,D4
+EUDR,C,supplementary_unit_qualifier,D4
+EUDR,C,percentage_estimate_or_deviation,D4
+EUDR,C,estimated_annual_quantity,D4
+EUDR,C,main_commodity_flag,D3
+EUDR,C,flegt_licence_no,D7
+EUDR,D,production_country,D2
+EUDR,D,production_region,D2
+EUDR,D,country_risk_level,D7
+EUDR,D,production_period,D5
+EUDR,D,supplier_id,D6
+EUDR,D,share_of_quantity,D6
+EUDR,D,mixing_mode,D6
+EUDR,E,plot_id,D2
+EUDR,E,location_mode,D2
+EUDR,E,geometry,D2
+EUDR,E,area_ha,D2
+EUDR,E,is_cattle_establishment,D2
+EUDR,E,producer_name,D6
+EUDR,E,production_place_name,D2
+EUDR,E,postal_address,D2
+EUDR,E,cadastral_identifier,D2
+EUDR,E,deforestation_check,D7
+EUDR,E,legality_evidence[],D7
+EUDR,E,indigenous_overlap,D7
+EUDR,F,party_type,D6
+EUDR,F,name,D6
+EUDR,F,postal_address,D6
+EUDR,F,email,D6
+EUDR,F,web_address,D6
+EUDR,F,supplier_role,D6
+EUDR,F,retail_end_user,D6
+EUDR,G,upstream_ref_type,D6
+EUDR,G,reference_number,D6
+EUDR,G,verification_number,D6
+EUDR,G,declaration_identifier,D6
+EUDR,G,ref_status_checked,D6
+EUDR,G,use_for_grouping,D6
+EUDR,G,is_contingency,D6
