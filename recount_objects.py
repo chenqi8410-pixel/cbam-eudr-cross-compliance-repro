@@ -1,5 +1,5 @@
 """Paper C: recompute data-object counts and shares from the deposited field mapping.
-Input: data/field_mapping.csv (regime, section_or_id, field, requirement, data_object).
+Input: data/field_mapping.csv (regime, section_or_id, field, data_object).
 The mapping was coded by the author from the CBAM supplier data-request kit (37 fields)
 and the EUDR field specification (77 fields). Engine source code is not included."""
 import csv, collections, pathlib
